@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Sports Predictor — 5+ Odds (Pre‑Match)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Sports Predictor</h1>
+    <div class="meta">
+      <span id="bankroll"></span>
+      <button id="refresh" title="Refresh now">Refresh</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Live Predictions (5.0+ Odds)</h2>
+      <p class="note">Auto-refreshes every 5 min. Uses fallback sample if API unavailable.</p>
+      <div id="status" class="status">Loading…</div>
+
+      <div class="table-wrap">
+        <table id="pred-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>League</th>
+              <th>Match</th>
+              <th>Pick</th>
+              <th>Best Odd</th>
+              <th>Confidence</th>
+              <th>Suggested Stake</th>
+              <th>Rationale</th>
+            </tr>
+          </thead>
+          <tbody id="pred-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>Recent Stored Matches</h3>
+      <div class="table-wrap">
+        <table id="stored-table">
+          <thead>
+            <tr>
+              <th>Saved</th>
+              <th>League</th>
+              <th>Match</th>
+              <th>Pick</th>
+              <th>Odd</th>
+              <th>Conf.</th>
+              <th>Stake</th>
+            </tr>
+          </thead>
+          <tbody id="stored-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <small>Bankroll management: Kelly with 0.5%–2% caps to protect weekly drawdown.</small>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
